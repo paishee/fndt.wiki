@@ -19,3 +19,5 @@
 > <b> [🛈](https://github.com/paishee/fndt/wiki/fetch()) fetch() </b>
 >
 > </tr> </td> </table>
+
+<br>
