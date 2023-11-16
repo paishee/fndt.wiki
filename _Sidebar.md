@@ -3,7 +3,7 @@
 
 > <table> <tr> <td> 
 >
-> [🛈](https://github.com/paishee/fndt/wiki/fetch()) fetch() 
+> <b> [🛈](https://github.com/paishee/fndt/wiki/fetch()) fetch() </b>
 >
 > </tr> </td> </table>
 
@@ -11,13 +11,13 @@
 
 > <table> <tr> <td> 
 >
-> [🛈](https://github.com/paishee/fndt/wiki/FunctionData) FunctionData 
+> <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData) FunctionData </b> 
 >
 > </tr> </td> </table>
 >
->> - [🛈](https://github.com/paishee/fndt/wiki/FunctionData.name) name
->> - [🛈](https://github.com/paishee/fndt/wiki/FunctionData.dataName) dataName
->> - [🛈](https://github.com/paishee/fndt/wiki/FunctionData.body) body
->> - [🛈](https://github.com/paishee/fndt/wiki/FunctionData.arguments) arguments
->> - [🛈](https://github.com/paishee/fndt/wiki/FunctionData.data) data
->> - [🛈](https://github.com/paishee/fndt/wiki/FunctionData.string) string
+>> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.name) name </b>
+>> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.dataName) dataName </b>
+>> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.body) body </b>
+>> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.arguments) arguments </b>
+>> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.data) data </b>
+>> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.string) string </b>
