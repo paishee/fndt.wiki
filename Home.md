@@ -2,7 +2,6 @@
 <b>for all info about fndt</b>
 
 If you have any issues, bugs, or suggestions report them [here](https://github.com/paishee/fndt/issues)
-
 <br>
 
 ### Installations
