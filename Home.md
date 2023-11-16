@@ -17,5 +17,3 @@ If you have any issues, bugs, or suggestions report them [here](https://github.c
 > ```console
 > npm i paishee/fndt
 > ```
-
-<br>
