@@ -2,7 +2,7 @@ fetches the data of a function<br>
 type: `Function`
 
 arguments:
-> - *f* `Function`:<br>
+> - *f* `Function`<br>
 > function input to fetch from<br>
 > works with most functions
 
