@@ -3,14 +3,6 @@
 
 > <table> <tr> <td> 
 >
-> <b> [🛈](https://github.com/paishee/fndt/wiki/fetch()) fetch() </b>
->
-> </tr> </td> </table>
-
-<br>
-
-> <table> <tr> <td> 
->
 > <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData) FunctionData </b> 
 >
 > </tr> </td> </table>
@@ -21,3 +13,9 @@
 >> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.arguments) arguments </b>
 >> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.data) data </b>
 >> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.string) string </b>
+
+> <table> <tr> <td> 
+>
+> <b> [🛈](https://github.com/paishee/fndt/wiki/fetch()) fetch() </b>
+>
+> </tr> </td> </table>
