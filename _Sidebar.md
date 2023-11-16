@@ -11,6 +11,8 @@
 >> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.dataName) dataName </b>
 >> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.body) body </b>
 >> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.arguments) arguments </b>
+>> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.isAsync) isAsync </b>
+>> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.isArrow) isArrow </b>
 >> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.data) data </b>
 >> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.string) string </b>
 
