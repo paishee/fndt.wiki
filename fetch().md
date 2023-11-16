@@ -3,7 +3,8 @@ type: `Function`
 
 arguments:
 > - *f* `Function`:
-> function input to fetch from, works with most functions
+> function input to fetch from<br>
+> works with most functions
 
 <br>
 
