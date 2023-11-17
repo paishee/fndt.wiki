@@ -2,6 +2,9 @@ type for function data<br>
 type: `Class`
 
 arguments:
+> - *sync* `Boolean`<br>
+> tells it if it should fetch in sync or not
+
 > - *f* `Function`<br>
 > function input to fetch from<br>
 > works with most functions
