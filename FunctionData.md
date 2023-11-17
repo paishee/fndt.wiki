@@ -54,7 +54,7 @@ function test(a, b="placeholder") {
 }
 
 
-new FunctionData(test, (data) => {
+new FunctionData(false, test, (data) => {
     console.log(data);
 });
 ```
