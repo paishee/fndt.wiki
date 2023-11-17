@@ -9,11 +9,15 @@ arguments:
 > - *?callback* `Function`<br>
 > optional function that runs when the function data is fetched<br>
 
+> - *?catcher* `Function`<br>
+> optional function that catches errors<br>
+
 <br>
 
 | <h3> Methods </h3> | <h3> Type </h3> | <h3> Description </h3> |
 | - | - | - |
-| <b>[🛈](https://github.com/paishee/fndt/wiki/FunctionData.then()) then()</b> | `Function` | adds a new listener |
+| <b>[🛈](https://github.com/paishee/fndt/wiki/FunctionData.then()) then()</b> | `Function` | adds a new data listener |
+| <b>[🛈](https://github.com/paishee/fndt/wiki/FunctionData.catch()) catch()</b> | `Function` | adds a new error listener |
 
 <br>
 
