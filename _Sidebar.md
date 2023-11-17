@@ -23,6 +23,11 @@
 > <table> <tr> <td> 
 >
 > <b> [🛈](https://github.com/paishee/fndt/wiki/fetch()) fetch() </b>
+>
+> </tr> </td> </table>
+
+> <table> <tr> <td> 
+>
 > <b> [🛈](https://github.com/paishee/fndt/wiki/fetchSync()) fetchSync() </b>
 >
 > </tr> </td> </table>
