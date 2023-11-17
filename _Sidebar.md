@@ -7,6 +7,9 @@
 >
 > </tr> </td> </table>
 >
+>> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.then()) then() </b>
+>
+>> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.pending) pending </b>
 >> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.name) name </b>
 >> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.dataName) dataName </b>
 >> - <b> [🛈](https://github.com/paishee/fndt/wiki/FunctionData.body) body </b>
