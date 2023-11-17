@@ -6,6 +6,9 @@ arguments:
 > function input to fetch from<br>
 > works with most functions
 
+> - *?callback* `Function`<br>
+> optional function that runs when the function data is fetched<br>
+
 <br>
 
 <table>
@@ -24,7 +27,9 @@ function test(a, b="placeholder") {
 }
 
 
-console.log(fndt.fetch(test));
+fndt.fetch(test, (data) => {
+    console.log(data);
+});
 ```
 
 </td>
@@ -33,6 +38,7 @@ console.log(fndt.fetch(test));
 
 ```js
 FunctionData {
+    pending: false,
     name: "test",
     dataName: "test",
     body: "console.log(a, b);",
