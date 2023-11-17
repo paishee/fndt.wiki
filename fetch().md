@@ -9,6 +9,9 @@ arguments:
 > - *?callback* `Function`<br>
 > optional function that runs when the function data is fetched<br>
 
+> - *?catcher* `Function`<br>
+> optional function that catches errors<br>
+
 <br>
 
 <table>
