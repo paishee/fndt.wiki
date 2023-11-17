@@ -6,10 +6,20 @@ arguments:
 > function input to fetch from<br>
 > works with most functions
 
+> - *?callback* `Function`<br>
+> optional function that runs when the function data is fetched<br>
+
 <br>
 
-| <h3> Properties</h3> | <h3> Type </h3> | <h3> Description </h3> |
+| <h3> Methods </h3> | <h3> Type </h3> | <h3> Description </h3> |
 | - | - | - |
+| <b>[🛈](https://github.com/paishee/fndt/wiki/FunctionData.then()) then()</b> | `Function` | adds a new listener |
+
+<br>
+
+| <h3> Properties </h3> | <h3> Type </h3> | <h3> Description </h3> |
+| - | - | - |
+| <b>[🛈](https://github.com/paishee/fndt/wiki/FunctionData.pending) pending</b> | `Boolean` | if the data is pending or not |
 | <b>[🛈](https://github.com/paishee/fndt/wiki/FunctionData.name) name</b> | `String` | fetched name of the function |
 | <b>[🛈](https://github.com/paishee/fndt/wiki/FunctionData.dataName) dataName</b> | `String` | name of the given function |
 | <b>[🛈](https://github.com/paishee/fndt/wiki/FunctionData.body) body</b> | `String` | body of the function |
@@ -37,7 +47,9 @@ function test(a, b="placeholder") {
 }
 
 
-console.log(new FunctionData(test));
+new FunctionData(test, (data) => {
+    console.log(data);
+});
 ```
 
 </td>
@@ -46,12 +58,11 @@ console.log(new FunctionData(test));
 
 ```js
 FunctionData {
+    pending: false,
     name: "test",
     dataName: "test",
     body: "console.log(a, b);",
     arguments: { a: null, b: "placeholder" },
-    isAsync: false,
-    isArrow: false,
     data: Function,
     string: "function test(a, b="placeholder") {
         console.log(a, b);
