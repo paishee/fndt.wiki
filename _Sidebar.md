@@ -1,5 +1,5 @@
 # fndt docs
-### [Home](https://github.com/paishee/stews/wiki)
+### [Home](https://github.com/paishee/fndt/wiki)
 
 > <table> <tr> <td> 
 >
